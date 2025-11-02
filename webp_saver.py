@@ -3,7 +3,7 @@ import time
 import cv2
 import folder_paths
 
-__VERSION__ = "v0.1.0"
+__VERSION__ = "v1.3.4"
 
 class SimpleWebpSaverNode:
     CATEGORY = "RubMacNodes"
