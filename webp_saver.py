@@ -6,7 +6,7 @@ import folder_paths
 __VERSION__ = "v1.3.4"
 
 class SimpleWebpSaverNode:
-    CATEGORY = "RubMacNodes"
+    CATEGORY = "QingForge"
     # RETURN_TYPES = ("IMAGE",)
     # RETURN_NAMES = ("image_output_name",)
 
