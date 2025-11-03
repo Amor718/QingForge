@@ -1,4 +1,3 @@
-import torch
 import torch.nn.functional as F
 
 __VERSION__ = "v1.0.0"
